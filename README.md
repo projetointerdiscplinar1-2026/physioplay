@@ -26,6 +26,7 @@ O projeto está alinhado ao **Objetivo de Desenvolvimento Sustentável 3 (ODS 3 
 - `relatório.pdf` — Documentação técnica completa do projeto, arquitetura, testes e resultados.
 - Pseudocódigo
 - Código
+- Pitch de apresentação
 
 ## Integrantes do Grupo
 
